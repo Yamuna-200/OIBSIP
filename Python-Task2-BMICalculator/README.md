@@ -43,4 +43,4 @@ py -3.12 bmi_calculator.py
 - `Screenshots/` – Output screenshots.
 
 ## Author
-Preetham H B
+Yamuna M
